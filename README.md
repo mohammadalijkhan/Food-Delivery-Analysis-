@@ -100,9 +100,3 @@ Factors such as traffic, weather, delivery distance, restaurant preparation time
 The project demonstrates how statistical techniques and unsupervised machine learning can be applied to food delivery data to identify unusual delivery durations. By comparing IQR and Isolation Forest, the analysis highlights the difference between extreme statistical outliers and a broader set of unusual observations.
 
 The findings can serve as a foundation for more advanced delivery-delay prediction and operational analysis when additional real-world delivery information becomes available.
-
-In simple words, what did you build?
-
-You built a Python-based food delivery analysis system that studies delivery-time patterns and uses two different approaches — IQR and Isolation Forest — to identify unusually long deliveries and compare their results.
-
-This is your actual project's scope. You have performed anomaly detection, not yet built a delivery-time prediction or root-cause identification system.
